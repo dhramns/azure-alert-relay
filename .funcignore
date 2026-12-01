@@ -1,0 +1,13 @@
+.git*
+.github/
+.venv/
+infra/
+tests/
+scripts/
+local.settings.json
+local.settings.sample.json
+pyproject.toml
+README.md
+__pycache__/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,32 @@
+{
+  "schemaId": "azureMonitorCommonAlertSchema",
+  "data": {
+    "essentials": {
+      "alertId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.AlertsManagement/alerts/aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+      "alertRule": "alert-platform-prod-role-assignment-write",
+      "severity": "Sev4",
+      "signalType": "Activity Log",
+      "monitorCondition": "Fired",
+      "monitoringService": "Activity Log - Administrative",
+      "alertTargetIDs": ["/subscriptions/00000000-0000-0000-0000-000000000000"],
+      "configurationItems": ["00000000-0000-0000-0000-000000000000"],
+      "firedDateTime": "2026-11-30T11:02:41.000Z",
+      "description": "Security-sensitive change: Microsoft.Authorization/roleAssignments/write.",
+      "essentialsVersion": "1.0",
+      "alertContextVersion": "1.0"
+    },
+    "alertContext": {
+      "authorization": { "action": "Microsoft.Authorization/roleAssignments/write", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000" },
+      "channels": "Operation",
+      "claims": "{}",
+      "caller": "someone@example.com",
+      "correlationId": "12345678-0000-0000-0000-000000000000",
+      "eventSource": "Administrative",
+      "eventTimestamp": "2026-11-30T11:02:30.000Z",
+      "level": "Informational",
+      "operationName": "Microsoft.Authorization/roleAssignments/write",
+      "status": "Succeeded",
+      "properties": {}
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaId": "azureMonitorCommonAlertSchema",
+  "data": {
+    "essentials": {
+      "alertId": "/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.AlertsManagement/alerts/11111111-2222-3333-4444-555555555555",
+      "alertRule": "alert-platform-prod-vm-cpu-high",
+      "severity": "Sev2",
+      "signalType": "Metric",
+      "monitorCondition": "Fired",
+      "monitoringService": "Platform",
+      "alertTargetIDs": [
+        "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/rg-app-prod/providers/microsoft.compute/virtualmachines/vm-web01"
+      ],
+      "configurationItems": ["vm-web01"],
+      "originAlertId": "00000000-0000-0000-0000-000000000000_rg-platform-prod-monitoring_microsoft.insights_metricalerts_alert-platform-prod-vm-cpu-high_-123456",
+      "firedDateTime": "2026-11-30T09:15:03.512Z",
+      "description": "Average CPU above 85% for 15 minutes. Runbook: https://github.com/dhramns/azure-monitoring-as-code/blob/main/runbooks/vm-cpu-high.md",
+      "essentialsVersion": "1.0",
+      "alertContextVersion": "1.0"
+    },
+    "alertContext": {
+      "properties": null,
+      "conditionType": "MultipleResourceMultipleMetricCriteria",
+      "condition": {
+        "windowSize": "PT15M",
+        "allOf": [
+          {
+            "metricName": "Percentage CPU",
+            "metricNamespace": "Microsoft.Compute/virtualMachines",
+            "operator": "GreaterThan",
+            "threshold": "85",
+            "timeAggregation": "Average",
+            "dimensions": [],
+            "metricValue": 93.42
+          }
+        ],
+        "windowStartTime": "2026-11-30T09:00:00.000Z",
+        "windowEndTime": "2026-11-30T09:15:00.000Z"
+      }
+    }
+  }
+}

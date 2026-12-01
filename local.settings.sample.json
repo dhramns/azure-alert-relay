@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "TEAMS_WEBHOOK_URL": "",
+    "SLACK_WEBHOOK_URL": "",
+    "DISCORD_WEBHOOK_URL": "",
+    "MIN_SEVERITY": "4",
+    "NOTIFY_RESOLVED": "true"
+  }
+}
